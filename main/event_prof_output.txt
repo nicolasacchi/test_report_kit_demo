@@ -1,13 +1,18 @@
-EventProf results for factory.create
+[TEST PROF INFO] EventProf results for factory.create
 
-Total time: 00:00.182 of 00:00.251 (72.31%)
+Total time: 00:00.152 of 00:00.216 (70.7%)
 Total events: 55
 
 Top 5 slowest suites (by time):
 
-OrderItem (./spec/models/order_item_spec.rb:3) – 00:00.039 (3 / 2) of 00:00.043 (91.37%)
-ShippingCalculator (./spec/services/shipping_calculator_spec.rb:3) – 00:00.037 (12 / 5) of 00:00.045 (82.02%)
-InventorySyncJob (./spec/jobs/inventory_sync_job_spec.rb:3) – 00:00.037 (12 / 2) of 00:00.044 (83.11%)
-Product (./spec/models/product_spec.rb:3) – 00:00.017 (9 / 13) of 00:00.037 (47.43%)
-Order (./spec/models/order_spec.rb:3) – 00:00.017 (7 / 7) of 00:00.033 (52.05%)
+InventorySyncJob (./spec/jobs/inventory_sync_job_spec.rb:3) – 00:00.035 (12 / 2) of 00:00.042 (83.45%)
+ShippingCalculator (./spec/services/shipping_calculator_spec.rb:3) – 00:00.030 (12 / 5) of 00:00.036 (82.11%)
+Order (./spec/models/order_spec.rb:3) – 00:00.026 (7 / 7) of 00:00.043 (62.21%)
+OrderItem (./spec/models/order_item_spec.rb:3) – 00:00.024 (3 / 2) of 00:00.027 (87.64%)
+Product (./spec/models/product_spec.rb:3) – 00:00.015 (9 / 13) of 00:00.032 (47.35%)
 
+[TEST PROF INFO] Report written: profiler=factory_prof path=tmp/test_prof/test-prof.result.json
+Coverage report generated for RSpec to coverage/index.html
+Line coverage: 137 / 178 (76.96%)
+Branch coverage: 23 / 53 (43.39%)
+Coverage report generated for RSpec to /home/runner/work/test_report_kit_demo/test_report_kit_demo/coverage/coverage.json. 137 / 178 LOC (76.97%) covered.

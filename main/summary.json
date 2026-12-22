@@ -10,17 +10,17 @@
   "diff_covered_lines": null,
   "diff_uncovered_lines": null,
   "diff_uncovered_files": [],
-  "duration_seconds": 0.254077586,
+  "duration_seconds": 0.218268386,
   "duration_formatted": "0s",
   "total_examples": 40,
   "failed_examples": 0,
   "pending_examples": 0,
-  "slowest_test_name": "OrderItem#subtotal_cents multiplies quantity by unit price",
+  "slowest_test_name": "InventorySyncJob#perform syncs products for active pharmacy",
   "slowest_test_duration": 0.03,
   "slowest_tests": [
     {
-      "description": "OrderItem#subtotal_cents multiplies quantity by unit price",
-      "file": "./spec/models/order_item_spec.rb:5",
+      "description": "InventorySyncJob#perform syncs products for active pharmacy",
+      "file": "./spec/jobs/inventory_sync_job_spec.rb:13",
       "duration": 0.03
     },
     {
@@ -29,13 +29,13 @@
       "duration": 0.03
     },
     {
-      "description": "InventorySyncJob#perform syncs products for active pharmacy",
-      "file": "./spec/jobs/inventory_sync_job_spec.rb:13",
-      "duration": 0.03
+      "description": "OrderItem#subtotal_cents multiplies quantity by unit price",
+      "file": "./spec/models/order_item_spec.rb:5",
+      "duration": 0.02
     },
     {
-      "description": "PaymentService#capture! captures confirmed orders",
-      "file": "./spec/services/payment_service_spec.rb:18",
+      "description": "Order#deliver! delivers shipped orders",
+      "file": "./spec/models/order_spec.rb:40",
       "duration": 0.01
     },
     {
@@ -44,27 +44,11 @@
       "duration": 0.01
     }
   ],
-  "total_factory_creates": 67,
-  "top_risks": [
-    {
-      "file": "app/services/pricing_engine.rb",
-      "coverage": 29.2,
-      "churn": 11
-    },
-    {
-      "file": "app/services/payment_service.rb",
-      "coverage": 60.0,
-      "churn": 6
-    },
-    {
-      "file": "app/services/cart_optimizer.rb",
-      "coverage": 71.4,
-      "churn": 6
-    }
-  ],
-  "peak_memory_mb": 82,
-  "cpu_user_seconds": 2.5,
-  "generated_at": "2026-03-26T15:28:02+00:00",
+  "total_factory_creates": null,
+  "top_risks": [],
+  "peak_memory_mb": 83,
+  "cpu_user_seconds": 2.3,
+  "generated_at": "2026-12-22T21:04:34+00:00",
   "branch": "main",
-  "sha": "70a732cc53de49df7ebd0b3bdf88367d502713d6"
+  "sha": "fb74a1e81760c488a1fe8672afcc705f32510ba8"
 }
