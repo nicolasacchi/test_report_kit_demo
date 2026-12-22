@@ -1,6 +1,7 @@
 {
   "days": 90,
   "files": {
-    ".github/workflows/test-report.yml": 1
+    ".github/workflows/ci.yml": 2,
+    ".github/workflows/test-report.yml": 5
   }
 }

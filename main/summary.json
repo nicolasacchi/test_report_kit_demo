@@ -10,45 +10,45 @@
   "diff_covered_lines": null,
   "diff_uncovered_lines": null,
   "diff_uncovered_files": [],
-  "duration_seconds": 0.218268386,
+  "duration_seconds": 0.153828645,
   "duration_formatted": "0s",
   "total_examples": 40,
   "failed_examples": 0,
   "pending_examples": 0,
-  "slowest_test_name": "InventorySyncJob#perform syncs products for active pharmacy",
-  "slowest_test_duration": 0.03,
+  "slowest_test_name": "OrderItem#subtotal_cents multiplies quantity by unit price",
+  "slowest_test_duration": 0.02,
   "slowest_tests": [
-    {
-      "description": "InventorySyncJob#perform syncs products for active pharmacy",
-      "file": "./spec/jobs/inventory_sync_job_spec.rb:13",
-      "duration": 0.03
-    },
-    {
-      "description": "ShippingCalculator#calculate adds weight surcharge for large orders",
-      "file": "./spec/services/shipping_calculator_spec.rb:26",
-      "duration": 0.03
-    },
     {
       "description": "OrderItem#subtotal_cents multiplies quantity by unit price",
       "file": "./spec/models/order_item_spec.rb:5",
       "duration": 0.02
     },
     {
-      "description": "Order#deliver! delivers shipped orders",
-      "file": "./spec/models/order_spec.rb:40",
-      "duration": 0.01
+      "description": "InventorySyncJob#perform syncs products for active pharmacy",
+      "file": "./spec/jobs/inventory_sync_job_spec.rb:13",
+      "duration": 0.02
+    },
+    {
+      "description": "ShippingCalculator#calculate adds weight surcharge for large orders",
+      "file": "./spec/services/shipping_calculator_spec.rb:26",
+      "duration": 0.02
     },
     {
       "description": "Order#recalculate_total! sums order item subtotals",
       "file": "./spec/models/order_spec.rb:51",
       "duration": 0.01
+    },
+    {
+      "description": "InventorySyncJob#perform skips inactive pharmacies",
+      "file": "./spec/jobs/inventory_sync_job_spec.rb:17",
+      "duration": 0.01
     }
   ],
   "total_factory_creates": null,
   "top_risks": [],
-  "peak_memory_mb": 83,
-  "cpu_user_seconds": 2.3,
-  "generated_at": "2026-12-22T21:04:34+00:00",
+  "peak_memory_mb": 84,
+  "cpu_user_seconds": 1.5,
+  "generated_at": "2026-12-22T21:37:59+00:00",
   "branch": "main",
-  "sha": "fb74a1e81760c488a1fe8672afcc705f32510ba8"
+  "sha": "c5063356433c4fe2175fe36199cc6778521718dc"
 }

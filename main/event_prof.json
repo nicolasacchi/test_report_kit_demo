@@ -1,54 +1,54 @@
 {
   "event": "factory.create",
-  "total_time": "00:00.152",
-  "total_run_time": "00:00.216",
-  "total_percentage": 70.7,
+  "total_time": "00:00.107",
+  "total_run_time": "00:00.152",
+  "total_percentage": 70.85,
   "total_events": 55,
   "suites": [
     {
+      "description": "OrderItem",
+      "location": "./spec/models/order_item_spec.rb:3",
+      "time": "00:00.026",
+      "event_count": 3,
+      "example_count": 2,
+      "run_time": "00:00.028",
+      "percentage": 91.25
+    },
+    {
       "description": "InventorySyncJob",
       "location": "./spec/jobs/inventory_sync_job_spec.rb:3",
-      "time": "00:00.035",
+      "time": "00:00.024",
       "event_count": 12,
       "example_count": 2,
-      "run_time": "00:00.042",
-      "percentage": 83.45
+      "run_time": "00:00.029",
+      "percentage": 83.36
     },
     {
       "description": "ShippingCalculator",
       "location": "./spec/services/shipping_calculator_spec.rb:3",
-      "time": "00:00.030",
+      "time": "00:00.021",
       "event_count": 12,
       "example_count": 5,
-      "run_time": "00:00.036",
-      "percentage": 82.11
-    },
-    {
-      "description": "Order",
-      "location": "./spec/models/order_spec.rb:3",
-      "time": "00:00.026",
-      "event_count": 7,
-      "example_count": 7,
-      "run_time": "00:00.043",
-      "percentage": 62.21
-    },
-    {
-      "description": "OrderItem",
-      "location": "./spec/models/order_item_spec.rb:3",
-      "time": "00:00.024",
-      "event_count": 3,
-      "example_count": 2,
-      "run_time": "00:00.027",
-      "percentage": 87.64
+      "run_time": "00:00.026",
+      "percentage": 82.28
     },
     {
       "description": "Product",
       "location": "./spec/models/product_spec.rb:3",
-      "time": "00:00.015",
+      "time": "00:00.011",
       "event_count": 9,
       "example_count": 13,
-      "run_time": "00:00.032",
-      "percentage": 47.35
+      "run_time": "00:00.024",
+      "percentage": 46.27
+    },
+    {
+      "description": "Order",
+      "location": "./spec/models/order_spec.rb:3",
+      "time": "00:00.010",
+      "event_count": 7,
+      "example_count": 7,
+      "run_time": "00:00.021",
+      "percentage": 51.22
     }
   ]
 }

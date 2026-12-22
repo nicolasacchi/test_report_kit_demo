@@ -10,34 +10,34 @@
 [TEST PROF INFO] EventProf enabled (factory.create)
 [TEST PROF INFO] RSpecDissect report
 
-Total time: 00:00.210
-Total setup time: 00:00.039
+Total time: 00:00.148
+Total setup time: 00:00.027
 
 
 Top 5 slowest suites by setup time:
 
-InventorySyncJob (./spec/jobs/inventory_sync_job_spec.rb:3) – 00:00.034 of 00:00.041 / 2 (before: 00:00.028, before let: 00:00.000, lazy let: 00:00.006)
- ↳ pharmacy – 00:00.006 (1)
+InventorySyncJob (./spec/jobs/inventory_sync_job_spec.rb:3) – 00:00.023 of 00:00.028 / 2 (before: 00:00.019, before let: 00:00.000, lazy let: 00:00.004)
+ ↳ pharmacy – 00:00.004 (1)
 
-ShippingCalculator (./spec/services/shipping_calculator_spec.rb:3) – 00:00.004 of 00:00.036 / 5 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.003)
- ↳ order – 00:00.003 (3)
+ShippingCalculator (./spec/services/shipping_calculator_spec.rb:3) – 00:00.003 of 00:00.026 / 5 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.002)
+ ↳ order – 00:00.002 (3)
 
-Product (./spec/models/product_spec.rb:3) – 00:00.000 of 00:00.031 / 13 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.000)
-Order (./spec/models/order_spec.rb:3) – 00:00.000 of 00:00.042 / 7 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.000)
-Pharmacy (./spec/models/pharmacy_spec.rb:3) – 00:00.000 of 00:00.008 / 6 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.000)
+Product (./spec/models/product_spec.rb:3) – 00:00.000 of 00:00.023 / 13 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.000)
+Order (./spec/models/order_spec.rb:3) – 00:00.000 of 00:00.020 / 7 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.000)
+Pharmacy (./spec/models/pharmacy_spec.rb:3) – 00:00.000 of 00:00.006 / 6 (before: 00:00.000, before let: 00:00.000, lazy let: 00:00.000)
 
 [TEST PROF INFO] EventProf results for factory.create
 
-Total time: 00:00.152 of 00:00.216 (70.7%)
+Total time: 00:00.107 of 00:00.152 (70.85%)
 Total events: 55
 
 Top 5 slowest suites (by time):
 
-InventorySyncJob (./spec/jobs/inventory_sync_job_spec.rb:3) – 00:00.035 (12 / 2) of 00:00.042 (83.45%)
-ShippingCalculator (./spec/services/shipping_calculator_spec.rb:3) – 00:00.030 (12 / 5) of 00:00.036 (82.11%)
-Order (./spec/models/order_spec.rb:3) – 00:00.026 (7 / 7) of 00:00.043 (62.21%)
-OrderItem (./spec/models/order_item_spec.rb:3) – 00:00.024 (3 / 2) of 00:00.027 (87.64%)
-Product (./spec/models/product_spec.rb:3) – 00:00.015 (9 / 13) of 00:00.032 (47.35%)
+OrderItem (./spec/models/order_item_spec.rb:3) – 00:00.026 (3 / 2) of 00:00.028 (91.25%)
+InventorySyncJob (./spec/jobs/inventory_sync_job_spec.rb:3) – 00:00.024 (12 / 2) of 00:00.029 (83.36%)
+ShippingCalculator (./spec/services/shipping_calculator_spec.rb:3) – 00:00.021 (12 / 5) of 00:00.026 (82.28%)
+Product (./spec/models/product_spec.rb:3) – 00:00.011 (9 / 13) of 00:00.024 (46.27%)
+Order (./spec/models/order_spec.rb:3) – 00:00.010 (7 / 7) of 00:00.021 (51.22%)
 
 [TEST PROF INFO] Report written: profiler=factory_prof path=tmp/test_prof/test-prof.result.json
 Coverage report generated for RSpec to coverage/index.html
